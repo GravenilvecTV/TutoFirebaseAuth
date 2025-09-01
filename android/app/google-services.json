@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "74410548711",
+    "project_id": "authdemo-9f528",
+    "storage_bucket": "authdemo-9f528.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74410548711:android:6b2ddd1b6420d1e8327142",
+        "android_client_info": {
+          "package_name": "fr.graven.auth_demo.auth_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "74410548711-n4eeqsa550dn4ofneqc8vq901alh34e0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "fr.graven.auth_demo.auth_demo",
+            "certificate_hash": "b3301fb680a5c6492e7a9153e6c2f7e054181046"
+          }
+        },
+        {
+          "client_id": "74410548711-p8d7p2fgke0kbsob5phsn25po8top5a0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaT04P1OpcfXHAxeG0gzh2yVLoEmNeHV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "74410548711-p8d7p2fgke0kbsob5phsn25po8top5a0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "74410548711-pgjn6o8qufjout90654eh17tkdfoupfs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "fr.graven.authdemo.authDemo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
