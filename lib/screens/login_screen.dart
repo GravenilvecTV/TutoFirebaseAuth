@@ -88,11 +88,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
 
-              OutlinedButton.icon(
-                onPressed: () {},
-                label: Text('Se connecter avec Google'),
-              ),
-
               ElevatedButton(onPressed: login, child: Text('Se connecter')),
             ],
           ),
